@@ -1,0 +1,204 @@
+   * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+   }
+   body {
+     background-color: whitesmoke;
+     overflow: auto;
+   }
+   .wrap {
+     padding: 10px;
+     background-color: rebeccapurple;
+     border-radius: 50px;
+     margin-top: 20px;
+   }
+   .head {
+     width: 100%;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-around;
+     background-color: rgb(215, 219, 219);
+     align-items: center;
+     height: 70px;
+     padding: 20px;
+   }
+   .head h1 {
+     margin-right: 70px;
+     text-decoration: underline;
+     font-family: Arial, Helvetica, sans-serif;
+     font-weight: 90;
+     color: rgb(72, 6, 134);
+   }
+   .head button {
+     border: none;
+   }
+   #phone {
+     height: 40px;
+     width: 40px;
+     border-radius: 50%;
+     transition: all 100ms ease ease-in-out;
+     background-color: rgb(158, 112, 200);
+   }
+   #phone i {
+     color: white;
+   }
+   #phone:hover {
+     transform: scale(1.1);
+     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+     background-color: rebeccapurple;
+   }
+   #pro {
+     width: 70px;
+     height: 40px;
+     border-radius: 20px;
+     transition: all 100ms ease-in-out;
+   }
+   #pro:hover {
+     transform: scale(1.1);
+     background-color: rebeccapurple;
+     color: white;
+     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+   }
+   #feed {
+     width: 80px;
+     height: 40px;
+     border-radius: 20px;
+     transition: all 100ms ease-in-out;
+   }
+   #feed:hover {
+     transform: scale(1.1);
+     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+     background-color: rebeccapurple;
+     color: white;
+   }
+   .hero {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     margin-top: 40px;
+     width: 100%;
+     height: 250px;
+   }
+   .hero:hover {
+     transform: scale(1.1);
+   }
+   .image {
+     width: 250px;
+     height: 250px;
+     background-size: cover;
+     border: 2px solid aqua;
+     border-radius: 50%;
+   }
+   #modle {
+     border-radius: 50%;
+     width: 250px;
+     height: 250px;
+   }
+   #hero_title {
+     text-align: center;
+     color: black;
+     font-weight: bold;
+     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+   }
+   .bio h1 {
+     margin-top: 50px;
+   }
+   #message {
+     margin-top: 10px;
+     padding: 10px;
+     text-align: center;
+     margin-left: 30px;
+     color: rgb(232, 230, 234);
+     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+   }
+   .Project {
+     width: 100%;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 20px;
+     padding: 20px;
+   }
+   .Project div {
+     width: 200px;
+     height: 300px;
+     background-color: white;
+     border-radius: 15px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+     overflow: hidden;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: center;
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+     color: white;
+     background-color: rebeccapurple;
+     font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+       "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+   }
+   .Project-img {
+     width: 200px;
+     height: 200px;
+     object-fit: cover;
+   }
+   #proImg {
+     margin-top: 20px;
+     border: 5px solid rebeccapurple;
+     width: 200px;
+     height: 200px;
+   }
+   .project1:hover {
+     transform: scale(1.1);
+   }
+   #card_image {
+     width: 200px;
+     height: 200px;
+   }
+   .project2:hover {
+     transform: scale(1.1);
+   }
+   #Contact {
+     width: 200px;
+     height: 150px;
+   }
+   .project3:hover {
+     transform: scale(1.1);
+   }
+   .project4 {
+     width: 200px;
+     height: 150px;
+   }
+   #landing_page {
+     width: 200px;
+     height: 150px;
+   }
+   .project4:hover {
+     transform: scale(1.1);
+   }
+   #calculater_img {
+     width: 200px;
+     height: 250px;
+   }
+   .project5:hover {
+     transform: scale(1.1);
+   }
+   @media (max-width: 600px) {
+     .head {
+       flex-direction: column;
+       height: auto;
+     }
+     .head h1 {
+       margin-right: 0;
+       margin-bottom: 10px;
+     }
+   }
+   .Project.active-hover {
+     transform: scale(1.05);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+   }
+   .Project div:hover {
+     transform: scale(1.05);
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+   }
